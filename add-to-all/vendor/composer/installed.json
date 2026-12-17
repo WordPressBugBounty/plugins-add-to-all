@@ -97,6 +97,7 @@
                 "phpunit/phpunit": "~4.8"
             },
             "time": "2019-02-05T23:41:09+00:00",
+            "published-time": "2020-01-23T22:48:53+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {

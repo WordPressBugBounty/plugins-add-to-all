@@ -136,6 +136,9 @@ class Settings {
 			'save_changes'         => esc_html__( 'Save Changes', 'add-to-all' ),
 			'reset_settings'       => esc_html__( 'Reset all settings', 'add-to-all' ),
 			'reset_button_confirm' => esc_html__( 'Do you really want to reset all these settings to their default values?', 'add-to-all' ),
+			'reset_button_title'   => __( 'Reset settings?', 'add-to-all' ),
+			'reset_confirm_label'  => __( 'Reset all settings', 'add-to-all' ),
+			'cancel_label'         => __( 'Cancel' ),
 			'modified_field'       => esc_html__( 'Modified from default setting', 'add-to-all' ),
 			'modified_legend'      => esc_html__( 'Setting modified from its default value', 'add-to-all' ),
 			'default_label'        => esc_html__( 'Default', 'add-to-all' ),
@@ -1015,7 +1018,7 @@ class Settings {
 		if ( false !== strpos( $file, 'add-to-all.php' ) ) {
 			$new_links = array(
 				'support'    => '<a href = "https://wordpress.org/support/plugin/add-to-all">' . esc_html__( 'Support', 'add-to-all' ) . '</a>',
-				'donate'     => '<a href = "https://wzn.io/donate-wz">' . esc_html__( 'Donate', 'add-to-all' ) . '</a>',
+				'donate'     => '<a href = "https://webberzone.com/go/donate-wz">' . esc_html__( 'Donate', 'add-to-all' ) . '</a>',
 				'contribute' => '<a href = "https://github.com/WebberZone/add-to-all">' . esc_html__( 'Contribute', 'add-to-all' ) . '</a>',
 			);
 
